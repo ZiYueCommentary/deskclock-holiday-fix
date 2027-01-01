@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DeskClock CN Holiday Fix</string>
+    <string name="module_description">Unlock Mainland China statutory workday/holiday alarm repeat options and official holiday data sync in Global/TW HyperOS DeskClock.</string>
+</resources>
